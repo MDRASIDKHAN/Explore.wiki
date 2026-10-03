@@ -1,5 +1,5 @@
 Idaho is known for more than potatoes. Its mountains, rivers, forests, farmland, mineral deposits, wildlife habitat, and public lands create a natural-resource network that supports communities throughout the state. **[Idaho Cities](https://idaho.wiki/)** are closely connected to these resources through agriculture, recreation, industry, water management, and conservation.
-![Idaho Cities: Exploring Boise, Idaho Falls, and Other Major Communities](https://chatgpt.com/backend-api/estuary/content?id=file_000000001a0881f4bd8096ed805fbc8a&ts=497514&p=fs&cid=1&sig=72300e96e1ea4888161383a78f0db8eae042e67eb9c6f5d228ac6ef8220eba6c&v=0)
+
 From the Snake River Plain to the northern forests, Idaho contains remarkably different landscapes within one state. The southern region includes extensive irrigated farmland, while northern Idaho features forested mountains and lakes. Central Idaho adds rugged mountain terrain, wilderness, rivers, and important wildlife habitats.
 
 Understanding Idaho natural resources also means understanding how communities use and protect them. Agriculture needs productive soil and dependable water. Forests provide timber, habitat, recreation, and watershed benefits. Rivers support farms, communities, fish, wildlife, and outdoor activities. Minerals contribute to manufacturing and construction while requiring responsible management.
